@@ -11,6 +11,7 @@
 <p align="center">
  <img src="https://skillicons.dev/icons?i=html,css,scss,bootstrap,mui,styledcomponents,pug,babel,js,ts,electron,expressjs,angular,react,redux,vue,pinia,svelte,vite,webpack,nodejs,postgres,mysql,sqlite,docker,linux,ubuntu,git,github,vercel&perline=6"></img>
 </p>
+
 ***
 
 <p align="center">
