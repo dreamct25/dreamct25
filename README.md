@@ -8,10 +8,9 @@
  - [Easy Todo Template (Demo docker CI/CD)](https://github.com/dreamct25/easy_todo_template)
 ***
 ## Usually Using
-<p align="center" style="display: grid;grid-template-columns: 1fr 1fr;">
- <img src="https://skillicons.dev/icons?i=html,css,scss,bootstrap,mui,styledcomponents,js,ts,react,redux,vue,svelte,electron,expressjs,vite,webpack,nodejs,postgres,mysql,sqlite,docker,linux,github,vercel&perline=6"></img>
+<p align="center">
+ <img src="https://skillicons.dev/icons?i=html,css,scss,bootstrap,mui,styledcomponents,pug,babel,js,ts,electron,expressjs,angular,react,redux,vue,pinia,svelte,vite,webpack,nodejs,postgres,mysql,sqlite,docker,linux,ubuntu,git,github,vercel&perline=6"></img>
 </p>
-
 ***
 
 <p align="center">
